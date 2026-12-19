@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head><title>Home & Catalogue · Nuvora Market</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7F7F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="css/shop.css">
+</head>
+<body class="shop-body">
+  <div class="announcement-bar"><span class="ui-icon" aria-hidden="true">✳</span> Thoughtful finds for everyday living <span class="announcement-dot">•</span> A better way to shop.</div>
+  <header class="site-header" id="site-header"></header>
+  <main class="container shop-main" id="main">
+  <section class="hero-section">
+    <div class="hero-copy"><p class="eyebrow">THE ART OF EVERYDAY LIVING</p><h1>Quiet objects for<br><em>daily rituals.</em></h1><p>Thoughtfully selected pieces that bring warmth, simplicity and intention to the spaces you call home.</p><a class="btn btn-primary" href="#catalogue">Explore the collection <span aria-hidden="true">→</span></a><div class="hero-note"><span class="hero-note-line"></span><span>Considered design · Everyday essentials</span></div></div>
+    <div class="hero-image-wrap"><img class="hero-image" src="../assets/images/hero-still-life.svg" alt="Sculptural still-life illustration in warm natural tones"><div class="hero-image-caption"><span>THE NU VORA EDIT</span><span>01 / EVERYDAY OBJECTS</span></div></div>
+  </section>
+  <section class="category-section" id="categories"><div class="section-heading"><div><p class="eyebrow">EXPLORE BY MOOD</p><h2>Shop by category</h2></div><span class="section-aside">A little something for every corner.</span></div><div id="category-tiles" class="category-tiles"><p class="muted">Loading categories…</p></div></section>
+  <section class="catalogue-section" id="catalogue"><div class="section-heading"><div><p class="eyebrow">THOUGHTFULLY CURATED</p><h2>Explore the catalogue</h2><p class="muted">Find a piece that feels just right.</p></div><span id="status" class="catalogue-count muted" role="status"></span></div>
+    <form id="filters" class="catalogue-filters" role="search"><div class="search-field"><span class="ui-icon" aria-hidden="true">⌕</span><label class="visually-hidden" for="search">Search products</label><input id="search" name="search" type="search" placeholder="Search the collection…" autocomplete="off"></div><div class="filter-field"><label class="visually-hidden" for="category">Category</label><select id="category" name="category"><option value="">All categories</option></select></div><div class="filter-field"><label class="visually-hidden" for="sort">Sort by</label><select id="sort" name="sort"><option value="newest">Newest first</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option><option value="name">Name</option></select></div><div class="price-filter"><label class="visually-hidden" for="min_price">Minimum price</label><input id="min_price" name="min_price" type="number" min="0" step="0.01" placeholder="Min $"><label class="visually-hidden" for="max_price">Maximum price</label><input id="max_price" name="max_price" type="number" min="0" step="0.01" placeholder="Max $"></div><button type="button" id="reset" class="btn btn-text">Reset filters</button></form>
+    <div id="msg" class="message" role="alert" hidden></div><div id="products" class="product-grid" aria-live="polite"></div><nav id="pagination" class="pagination" aria-label="Product pages"></nav>
+  </section>
+</main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="index.html">Nuvora Market</a><span>Considered pieces for everyday rituals.</span><span>© Nuvora Market</span></div></footer>
+  
+<script src="../shared/js/config.js"></script>
+<script src="../shared/js/api.js"></script>
+<script src="../shared/js/ui.js"></script>
+
+  <script src="js/index.js"></script>
+</body></html>
