@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>My Orders · Nuvora Market</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F7F7F2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../shared/css/base.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body class="shop-body">
+
+    <div class="announcement-bar">
+        <span class="ui-icon" aria-hidden="true">✳</span>
+        Thoughtful finds for everyday living
+        <span class="announcement-dot">•</span>
+        A better way to shop.
+    </div>
+
+    <header class="site-header" id="site-header"></header>
+
+    <main class="container shop-main inner-page" id="main">
+
+        <div class="page-intro">
+            <p class="eyebrow">YOUR PURCHASES</p>
+            <h1>My orders</h1>
+            <p class="muted">
+                A little overview of everything you have ordered.
+            </p>
+        </div>
+
+        <div id="msg" class="message" role="alert" hidden></div>
+
+        <p id="status" class="loading-note" role="status">
+            Loading your orders…
+        </p>
+
+        <div id="orders" class="orders-list"></div>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a class="footer-brand" href="index.html">
+                Nuvora Market
+            </a>
+
+            <span>
+                Considered pieces for everyday rituals.
+            </span>
+
+            <span>© Nuvora Market</span>
+
+        </div>
+
+    </footer>
+
+    <script src="../shared/js/config.js"></script>
+    <script src="../shared/js/api.js"></script>
+    <script src="../shared/js/ui.js"></script>
+
+    <script src="js/orders.js"></script>
+
+</body>
+
+</html>
