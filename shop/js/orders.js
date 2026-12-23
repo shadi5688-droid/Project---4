@@ -1,7 +1,6 @@
 "use strict";
 
-// MODULE S4 · Customer order history
-
+// MODULE S4 · Customer order history · Owner: [shatha]
 const allowed = requireLogin();
 
 if (allowed) renderHeader("orders");
