@@ -145,3 +145,25 @@ function change(item, quantity, button) {
 }
 
 
+function removeItem(item, button) {
+    return run(button, () =>
+        api("/cart/" + item.product_id, { method: "DELETE" })
+    );
+}
+
+async function load() {
+    try {
+        render(await api("/cart"));
+    } catch (err) {
+        statusEl.textContent = "";
+        showMessage("#msg", err.message);
+    }
+}
+
+if (allowed) load();
+
+$("#empty").addEventListener("click", async () => {
+    if (await confirmAction("Empty your cart?", "Empty cart")) {
+        run($("#empty"), () => api("/cart", { method: "DELETE" }));
+    }
+});

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Order details · Nuvora Market Admin</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F7F7F2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../shared/css/base.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-layout">
+
+        <aside id="admin-sidebar" class="admin-sidebar"></aside>
+
+        <div class="admin-workspace">
+
+            <header id="site-header" class="admin-topbar"></header>
+
+            <main class="admin-main container" id="main">
+                <div class="order-detail-top">
+                    <a class="btn btn-ghost" href="orders.html">← Back to orders</a>
+                </div>
+                <h1 id="title">Order</h1>
+                <div id="msg" class="message" role="alert" hidden></div>
+                <p id="status" class="loading-note" role="status">Loading order…</p>
+
+                <div id="order" hidden>
+                    <div class="order-detail-grid">
+                        <section class="admin-card">
+                            <h2>Customer</h2>
+                            <p id="customer"></p>
+                            <p id="email" class="muted"></p>
+                            <p id="address"></p>
+                        </section>
+
+                        <section class="admin-card">
+                            <h2>Status</h2>
+                            <p id="date" class="muted"></p>
+                            <p id="badge"></p>
+                            <form id="status-form" class="form">
+                                <div class="field">
+                                    <label for="new-status">Change status to</label>
+                                    <select id="new-status"></select>
+                                </div>
+                                <button id="save" type="submit" class="btn btn-primary">Update status</button>
+                            </form>
+                        </section>
+                    </div>
+
+                    <section class="admin-card table-card order-items-panel">
+                        <div class="table-wrap">
+                            <table class="table">
+                                <thead>
+                                    <tr><th>PRODUCT</th><th class="num">PRICE</th><th class="num">QTY</th><th class="num">SUBTOTAL</th></tr>
+                                </thead>
+                                <tbody id="rows"></tbody>
+                            </table>
+                        </div>
+                        <div class="order-total-row">Total <strong id="total"></strong></div>
+                    </section>
+                </div>
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="../shared/js/config.js"></script>
+    <script src="../shared/js/api.js"></script>
+    <script src="../shared/js/ui.js"></script>
+    <script src="js/order.js"></script>
+
+</body>
+
+</html>
