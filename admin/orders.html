@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Orders Management · Nuvora Market Admin</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F7F7F2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../shared/css/base.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-layout">
+
+        <aside id="admin-sidebar" class="admin-sidebar"></aside>
+
+        <div class="admin-workspace">
+
+            <header id="site-header" class="admin-topbar"></header>
+
+            <main class="admin-main container" id="main">
+
+                <div class="admin-page-heading">
+
+                    <div>
+                        <p class="eyebrow">FULFILMENT</p>
+                        <h1>Orders</h1>
+                        <p class="muted">Review purchases and keep every order moving.</p>
+                    </div>
+
+                    <button id="export" type="button" class="btn btn-outline">
+                        <span class="ui-icon" aria-hidden="true">↓</span>
+                        Export CSV
+                    </button>
+
+                </div>
+
+                <form class="admin-toolbar" id="filters">
+
+                    <div class="field compact-field">
+
+                        <label for="status-filter">Order status</label>
+
+                        <select id="status-filter">
+                            <option value="">All statuses</option>
+                            <option>pending</option>
+                            <option>paid</option>
+                            <option>shipped</option>
+                            <option>delivered</option>
+                            <option>cancelled</option>
+                        </select>
+
+                    </div>
+
+                    <span class="toolbar-note">Filter your order queue</span>
+
+                </form>
+
+                <div id="msg" class="message" role="alert" hidden></div>
+
+                <p id="status" class="loading-note" role="status">
+                    Loading orders…
+                </p>
+
+                <section class="admin-card table-card" id="table-wrap" hidden>
+
+                    <div class="table-wrap">
+
+                        <table class="table">
+
+                            <thead>
+                                <tr>
+                                    <th>ORDER</th>
+                                    <th>CUSTOMER</th>
+                                    <th>DATE</th>
+                                    <th class="num">ITEMS</th>
+                                    <th class="num">TOTAL</th>
+                                    <th>STATUS</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="rows"></tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+                <nav id="pagination" class="pagination" aria-label="Order pages"></nav>
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="../shared/js/config.js"></script>
+    <script src="../shared/js/api.js"></script>
+    <script src="../shared/js/ui.js"></script>
+    <script src="js/orders.js"></script>
+
+</body>
+
+</html>
