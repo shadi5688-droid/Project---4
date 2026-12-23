@@ -1,6 +1,6 @@
 "use strict";
 
-// MODULE A4 · Admin order details · Owner: [name]
+// MODULE A4 · Admin order details · Owner: [shatha]
 
 const allowed = requireAdmin();
 if (allowed) renderHeader("orders");
