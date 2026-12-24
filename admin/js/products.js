@@ -3,6 +3,8 @@
 const allowed = requireAdmin();
 if (allowed) renderHeader("products");
 
+
+
 let page = 1;
 let search = "";
 let requestId = 0;
@@ -62,3 +64,4 @@ if (allowed) {
   $("#search").addEventListener("input", debounce((e) => { search = e.target.value.trim(); page = 1; load(); }, 400));
   load();
 }
+
