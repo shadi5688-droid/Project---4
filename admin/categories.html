@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><title>Categories Management · Nuvora Market Admin</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7F7F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body"><div class="admin-layout"><aside id="admin-sidebar" class="admin-sidebar"></aside><div class="admin-workspace"><header id="site-header" class="admin-topbar"></header><main class="admin-main container" id="main"><div class="admin-page-heading"><div><p class="eyebrow">COLLECTION STRUCTURE</p><h1>Categories</h1><p class="muted">Organize products into easy-to-explore collections.</p></div></div><div id="msg" class="message" role="alert" hidden></div><section class="admin-card category-create"><div><p class="eyebrow">NEW COLLECTION</p><h2>Add a category</h2><p class="muted">Give your products a clear home.</p></div><form id="add-form" class="category-form" novalidate><div class="field"><label for="name">Category name</label><input id="name" name="name" type="text" placeholder="e.g. Ceramics & Tableware" required></div><button id="add" type="submit" class="btn btn-primary">Create category <span aria-hidden="true">＋</span></button></form></section><p id="status" class="loading-note" role="status">Loading categories…</p><section class="admin-card table-card" id="table-wrap" hidden><div class="card-heading"><div><p class="eyebrow">YOUR COLLECTIONS</p><h2>Manage categories</h2></div></div><div class="table-wrap"><table class="table"><thead><tr><th>CATEGORY</th><th class="num">PRODUCTS</th><th>ACTIONS</th></tr></thead><tbody id="rows"></tbody></table></div></section></main></div></div>
+
+<script src="../shared/js/config.js"></script>
+<script src="../shared/js/api.js"></script>
+<script src="../shared/js/ui.js"></script>
+<script src="js/categories.js"></script></body></html>
