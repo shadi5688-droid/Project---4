@@ -8,7 +8,7 @@ const button = $("#submit");
 
 $("#toggle").addEventListener("click", (e) => {
   const input = $("#password");
-  const show = input.type === "password";
+  const show = input.type === "password"; 
   input.type = show ? "text" : "password";
   e.target.textContent = show ? "Hide" : "Show";
 });

@@ -7,10 +7,10 @@ if (auth.token()) {
   location.replace("index.html");
 }
 
-const form = $("#form");
-const button = $("#submit");
+const form = $("#form"); 
+const button = $("#submit"); 
 
-$("#toggle").addEventListener("click", (e) => {
+$("#toggle").addEventListener("click", (e) => { 
   const show = $("#password").type === "password";
   $("#password").type = show ? "text" : "password";
   $("#password_confirmation").type = show ? "text" : "password";

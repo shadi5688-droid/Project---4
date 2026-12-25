@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><title>Admin Login · Nuvora Market</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F7F7F2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../shared/css/base.css">
+<link rel="stylesheet" href="css/admin.css">
+</head><body class="admin-login-body"><main class="admin-auth-shell"><a class="admin-auth-brand" href="../index.html"><img src="../assets/images/logo.svg" alt="Nuvora Market"><span>NUVORA <small>MARKET</small></span></a><section class="admin-auth-card"><div class="auth-heading"><p class="eyebrow">PRIVATE WORKSPACE</p><h1>Welcome back.</h1><p class="muted">Sign in to manage your Nuvora Market store.</p></div><div id="msg" class="message" role="alert" hidden></div><form id="form" class="form auth-form" novalidate><div class="field"><label for="email">Staff email</label><input id="email" name="email" type="email" autocomplete="username" placeholder="admin@shop.test" required></div><div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required></div><button id="submit" type="submit" class="btn btn-primary btn-block">Sign in to dashboard <span aria-hidden="true">→</span></button></form><a class="back-to-shop" href="../shop/index.html">← Return to customer shop</a></section></main>
+<script src="../shared/js/config.js"></script>
+<script src="../shared/js/api.js"></script> 
+<script src="../shared/js/ui.js"></script>
+<script src="js/login.js"></script></body></html>

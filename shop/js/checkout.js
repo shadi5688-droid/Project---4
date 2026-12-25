@@ -10,28 +10,28 @@ const statusEl = $("#status");
 
 function summary(cart) {
     const lines = $("#lines");
-    lines.textContent = "";
+    lines.textContent = "";  
 
     cart.items.forEach((item) => {
         const name = item.product ? item.product.name : "Product";
 
-        lines.appendChild(
+        lines.appendChild( 
             el("li", {},
                 el("span", { text: name + " × " + item.quantity }),
-                el("span", { text: formatPrice(item.subtotal) })
+                el("span", { text: formatPrice(item.subtotal) }) 
             )
         );
-    });
+    }); 
 
     $("#total").textContent = formatPrice(cart.total);
 }
-
+ 
 async function init() {
-    try {
+    try { 
         const cart = await api("/cart");
         statusEl.textContent = "";
 
-        if (!cart.items || !cart.items.length) {
+        if (!cart.items || !cart.items.length) {  
             showMessage(
                 "#msg",
                 "Your cart is empty. Add something before checking out.",
