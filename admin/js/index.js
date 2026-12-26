@@ -53,6 +53,7 @@ function render(raw) {
     el("td", { class: "num", text: formatPrice(o.total) }))));
 }
 
+
 async function init() {
   try {
     render(await api("/admin/stats"));
