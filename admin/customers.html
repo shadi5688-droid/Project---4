@@ -1,14 +1,18 @@
 <!doctype html><html lang="en"><head><title>Customers Management · Nuvora Market Admin</title>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#F7F7F2">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="../shared/css/base.css">
 <link rel="stylesheet" href="css/admin.css">
+
 </head>
+
 <body class="admin-body"><div class="admin-layout"><aside id="admin-sidebar" class="admin-sidebar"></aside><div class="admin-workspace"><header id="site-header" class="admin-topbar"></header><main class="admin-main container" id="main"><div class="admin-page-heading"><div><p class="eyebrow">YOUR COMMUNITY</p><h1>Customers</h1><p class="muted">A simple overview of people who shop with you.</p></div></div><form class="admin-toolbar" role="search"><div class="search-field"><span class="ui-icon" aria-hidden="true">⌕</span><label class="visually-hidden" for="search">Search customers by name</label><input id="search" type="search" autocomplete="off" placeholder="Search customers by name…"></div></form><div id="msg" class="message" role="alert" hidden></div><p id="status" class="loading-note" role="status">Loading customers…</p><section class="admin-card table-card" id="table-wrap" hidden><div class="table-wrap"><table class="table"><thead><tr><th>CUSTOMER</th><th>EMAIL</th><th class="num">ORDERS</th><th>DATE JOINED</th></tr></thead><tbody id="rows"></tbody></table></div></section></main></div></div>
 
 <script src="../shared/js/config.js"></script>
