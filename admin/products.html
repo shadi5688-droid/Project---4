@@ -1,7 +1,9 @@
 <!doctype html><html lang="en"><head><title>Products Management · Nuvora Market Admin</title>
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#F7F7F2">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -9,6 +11,7 @@
 <link rel="stylesheet" href="../shared/css/base.css">
 <link rel="stylesheet" href="css/admin.css">
 </head>
+
 <body class="admin-body"><div class="admin-layout"><aside id="admin-sidebar" class="admin-sidebar"></aside><div class="admin-workspace"><header id="site-header" class="admin-topbar"></header><main class="admin-main container" id="main"><div class="admin-page-heading"><div><p class="eyebrow">YOUR CATALOGUE</p><h1>Products management</h1><p class="muted">Keep your collection accurate and up to date.</p></div><a class="btn btn-primary" href="product-form.html"><span aria-hidden="true">＋</span> Add product</a></div><form class="admin-toolbar" role="search" id="filters"><div class="search-field"><span class="ui-icon" aria-hidden="true">⌕</span><label class="visually-hidden" for="search">Search products</label><input id="search" type="search" autocomplete="off" placeholder="Search by product name…"></div><span class="toolbar-note">Inventory overview</span></form><div id="msg" class="message" role="alert" hidden></div><p id="status" class="loading-note" role="status">Loading products…</p><section class="admin-card table-card" id="table-wrap" hidden><div class="table-wrap"><table class="table"><thead><tr><th>PRODUCT</th><th>CATEGORY</th><th class="num">PRICE</th><th class="num">STOCK</th><th>ACTIONS</th></tr></thead><tbody id="rows"></tbody></table></div></section><nav id="pagination" class="pagination" aria-label="Product pages"></nav></main></div></div>
 
 <script src="../shared/js/config.js"></script>
